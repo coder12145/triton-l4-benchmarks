@@ -135,7 +135,7 @@ Production-style fused **OpenAI Triton** kernels for modern LLM workloads (Llama
 
 ### Option 2: CLI (Linux / CUDA)
 ```bash
-git clone https://github.com/<your-username>/triton-l4-benchmarks.git
+git clone https://github.com/<coder12345>/triton-l4-benchmarks.git
 cd triton-l4-benchmarks
 pip install -r requirements.txt
 python bench_all.py --dtype fp16 --save-plot assets/benchmark_l4.png
